@@ -1,0 +1,199 @@
+<!-- ================== TIDIO LIVE CHAT ================== -->
+<script src="//code.tidio.co/YOUR_TIDIO_PUBLIC_KEY.js" async></script>
+
+<!-- ================== TIDIO ENHANCEMENTS ================== -->
+<script>
+document.addEventListener("tidioChat-ready", function () {
+
+    /* 1️⃣ Privacy & Compliance Message */
+    window.tidioChatApi.displayMessage(
+        "🔒 Your information is used only for academic communication with the college."
+    );
+
+    /* 2️⃣ Admissions Page Auto-Open */
+    if (window.location.pathname.toLowerCase().includes("admissions")) {
+        window.tidioChatApi.open();
+    }
+
+    /* 3️⃣ Language Detection (International Students) */
+    const lang = navigator.language || navigator.userLanguage;
+    if (lang.startsWith("fr")) {
+        window.tidioChatApi.displayMessage("Bonjour 👋 Comment pouvons-nous vous aider ?");
+    } else if (lang.startsWith("es")) {
+        window.tidioChatApi.displayMessage("Hola 👋 ¿En qué podemos ayudarte?");
+    } else {
+        window.tidioChatApi.displayMessage(
+            "👋 Hi! Ask us about admissions, courses, fees, or scholarships."
+        );
+    }
+
+});
+
+/* 4️⃣ Delayed Chat Trigger (20 seconds) */
+setTimeout(function () {
+    if (window.tidioChatApi) {
+        window.tidioChatApi.open();
+    }
+}, 20000);
+
+/* 5️⃣ Analytics / Interaction Tracking */
+document.addEventListener("tidioChat-newMessage", function () {
+    console.log("Tidio chat interaction detected");
+    // Example: Google Analytics / Meta Pixel trigger
+});
+</script>
+
+<!-- ================== MOBILE UI OPTIMIZATION ================== -->
+<style>
+@media (max-width: 768px) {
+    #tidio-chat iframe {
+        bottom: 80px !important;
+    }
+}
+</style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CityCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================== HOSPITAL COLORS ================== -->
+    <!-- Primary: Medical Blue | Secondary: Green | Accent: White -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f9fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #0a6ebd; /* Medical Blue */
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #0d8f7a; /* Hospital Green */
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0a6ebd;
+        }
+
+        footer {
+            background-color: #0a6ebd;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CityCare Multispeciality Hospital</h1>
+    <p>Compassion • Care • Commitment</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Doctors</a>
+    <a href="#">Services</a>
+    <a href="#">Appointments</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            CityCare Hospital provides 24/7 emergency services, advanced diagnostics,
+            and specialized medical care with experienced doctors and modern facilities.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Contact Information</h2>
+        <p><strong>📍 Address:</strong> 123 Health Avenue, Green Park, New Delhi, India</p>
+        <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+        <p><strong>✉ Email:</strong> contact@citycarehospital.com</p>
+        <p><strong>⏰ Working Hours:</strong> 24 × 7 Emergency Services</p>
+    </div>
+
+    <div class="card">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Emergency & Trauma Care</li>
+            <li>Outpatient & Inpatient Services</li>
+            <li>Cardiology & Neurology</li>
+            <li>Diagnostics & Laboratory</li>
+            <li>Pharmacy & Ambulance</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 CityCare Hospital | All Rights Reserved</p>
+</footer>
+
+<!-- ================== TIDIO LIVE CHAT ================== -->
+<script src="//code.tidio.co/YOUR_TIDIO_PUBLIC_KEY.js" async></script>
+
+<script>
+document.addEventListener("tidioChat-ready", function () {
+
+    // Privacy message for healthcare compliance
+    window.tidioChatApi.displayMessage(
+        "🔒 Your information is confidential and used only for medical assistance."
+    );
+
+    // Friendly hospital greeting
+    window.tidioChatApi.displayMessage(
+        "👋 Hello! Need help with appointments, doctors, or emergency services?"
+    );
+
+});
+</script>
+
+</body>
+</html>
